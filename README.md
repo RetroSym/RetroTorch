@@ -71,11 +71,11 @@ different handling:
 
 ## Install
 
-Download from the **[latest release](https://github.com/manojanasuri16/RetroTorch/releases/latest)**:
+Download from the **[latest release](https://github.com/RetroSym/RetroTorch/releases/latest)**:
 
 - **`RetroTorch.sis`**: the installer asks for **phone memory or memory card**. Either works, wherever Python for S60 is installed (see [Memory card](#memory-card)).
 
-You need **Python for S60 1.4.5** (`PythonForS60_1_4_5_3rdEd.sis`) installed first. It's also attached to the [RetroSend releases](https://github.com/manojanasuri16/RetroSend/releases/latest).
+You need **Python for S60 1.4.5** (`PythonForS60_1_4_5_3rdEd.sis`) installed first. It's also attached to the [RetroSend releases](https://github.com/RetroSym/RetroSend/releases/latest).
 
 On the phone:
 
@@ -144,8 +144,8 @@ Things learned on a real N79:
 
 ## More apps for the Nokia N79
 
-- **[RetroSend](https://github.com/manojanasuri16/RetroSend)**: send and receive files and text with the LocalSend app on phones and computers, over Wi-Fi.
-- **[RetroTele](https://github.com/manojanasuri16/RetroTele)**: a Telegram client that talks to Telegram directly, no PC or proxy needed.
+- **[RetroSend](https://github.com/RetroSym/RetroSend)**: send and receive files and text with the LocalSend app on phones and computers, over Wi-Fi.
+- **[RetroTele](https://github.com/RetroSym/RetroTele)**: a Telegram client that talks to Telegram directly, no PC or proxy needed.
 
 Like this app, both are Python for S60 1.4.5 apps that install to phone memory or the memory card.
 
@@ -153,15 +153,15 @@ Like this app, both are Python for S60 1.4.5 apps that install to phone memory o
 
 The reusable parts of RetroTorch live in their own open-source repos (MIT):
 
-- [symbian-torch-pyd](https://github.com/manojanasuri16/symbian-torch-pyd): the native `torchhw.pyd` module (camera LED torch, HWRM lights, ECam flash).
-- [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox): the memory-card fix (rscfix), packaging tools and Python 2.2 checkers.
-- [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain): the Linux toolchain used to build the native module.
+- [symbian-torch-pyd](https://github.com/RetroSym/symbian-torch-pyd): the native `torchhw.pyd` module (camera LED torch, HWRM lights, ECam flash).
+- [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox): the memory-card fix (rscfix), packaging tools and Python 2.2 checkers.
+- [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): the Linux toolchain used to build the native module.
 
 The full list is on the [RetroArchive Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/), and RetroTorch's own page is on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/apps/retrotorch/).
 
 ## Building
 
-You need Linux, plus [RetroSend](https://github.com/manojanasuri16/RetroSend)'s `tools/` folder checked out next to this repository (its `setup.sh` provides ensymble and Python 2.7).
+You need Linux, plus [RetroSend](https://github.com/RetroSym/RetroSend)'s `tools/` folder checked out next to this repository (its `setup.sh` provides ensymble and Python 2.7).
 
 ```sh
 # PC tests (Python 2.7 with fake S60 modules) and screenshots
