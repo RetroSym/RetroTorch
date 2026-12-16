@@ -201,6 +201,10 @@ pys60/
 tools/symbian-sdk/   Symbian toolchain setup (copy next to the repository)
 ```
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Third-party components keep their own licences.
