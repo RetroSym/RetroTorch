@@ -1,6 +1,6 @@
 # RetroTorch
 
-A torch app for the **Nokia N79**, **N82** and other S60 3rd Edition phones (FP1 and FP2). Its main light is the **camera's LED flash as a steady torch**, and it can also use every other light the phone has: the screen in any colour, the keypad light, and any extra lights the phone reports.
+A torch app for **S60v3 phones** (S60 3rd Edition, FP1 and FP2: N79, N82 and others). Its main light is the **camera's LED flash as a steady torch**, and it can also use every other light the phone has: the screen in any colour, the keypad light, and any extra lights the phone reports.
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@ A torch app for the **Nokia N79**, **N82** and other S60 3rd Edition phones (FP1
 - [Troubleshooting](#troubleshooting)
 - [Memory card](#memory-card)
 - [How it works](#how-it-works)
-- [More apps for the Nokia N79](#more-apps-for-the-nokia-n79)
+- [More apps for S60v3 phones](#more-apps-for-s60v3-phones)
 - [Building](#building)
 - [Project layout](#project-layout)
 
@@ -142,7 +142,7 @@ Things learned on a real N79:
 - The N79's light targets are `0x83`: display, keypad and custom target 4.
 - On S60 3rd Edition FP1 (N82) the camera API is older — no `CCamera::New2L`, no `CCameraAdvancedSettings` — and the flash is xenon, so RetroTorch ships the lights-only FP1 build and uses PyS60's camera module for flash bursts there.
 
-## More apps for the Nokia N79
+## More apps for S60v3 phones
 
 - **[RetroSend](https://github.com/RetroSym/RetroSend)**: send and receive files and text with the LocalSend app on phones and computers, over Wi-Fi.
 - **[RetroTele](https://github.com/RetroSym/RetroTele)**: a Telegram client that talks to Telegram directly, no PC or proxy needed.
